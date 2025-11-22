@@ -1,0 +1,130 @@
+/* ---------------- Media Queries for Calculator ---------------- */
+
+/* Extra small devices (phones <576px) */
+@media (max-width: 575px) {
+    .main {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    .display input {
+        font-size: 1.5rem;
+        min-height: 40px;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 8px 0;
+    }
+
+    .btn.equals {
+        font-size: 18px;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Small devices (phones ≥576px and <768px) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .main {
+        max-width: 250px;
+        padding: 18px;
+    }
+
+    .display input {
+        font-size: 1.7rem;
+        min-height: 45px;
+    }
+
+    .btn {
+        font-size: 18px;
+        padding: 9px 0;
+    }
+
+    .btn.equals {
+        font-size: 20px;
+    }
+
+    footer p {
+        font-size: 1rem;
+    }
+}
+
+/* Medium devices (tablets ≥768px and <992px) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .main {
+        max-width: 280px;
+        padding: 20px;
+    }
+
+    .display input {
+        font-size: 1.9rem;
+        min-height: 50px;
+    }
+
+    .btn {
+        font-size: 19px;
+        padding: 10px 0;
+    }
+
+    .btn.equals {
+        font-size: 21px;
+    }
+
+    footer p {
+        font-size: 1.1rem;
+    }
+}
+
+/* Large devices (desktop ≥992px) */
+@media (min-width: 992px) {
+    .main {
+        max-width: 300px;
+        padding: 20px;
+    }
+
+    .display input {
+        font-size: 2rem;
+        min-height: 50px;
+    }
+
+    .btn {
+        font-size: 20px;
+        padding: 10px 0;
+    }
+
+    .btn.equals {
+        font-size: 22px;
+    }
+
+    footer p {
+        font-size: 1.2rem;
+    }
+}
+
+/* Extra: Very small screens (like small watches or hypothetical tiny phones) */
+@media (max-width: 320px) {
+    .display input {
+        font-size: 1.2rem;
+        min-height: 35px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 6px 0;
+    }
+
+    .btn.equals {
+        font-size: 16px;
+    }
+
+    .main {
+        padding: 10px;
+    }
+
+    footer p {
+        font-size: 0.8rem;
+    }
+}
